@@ -1,0 +1,1 @@
+# synchronous-remove-element-array
